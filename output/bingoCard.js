@@ -22187,7 +22187,7 @@
 		"You're just jealous",
 		"All AI is suddenly the same",
 		"All AI detectors are the same",
-		"No proof is every enough!",
+		"No proof is ever enough!",
 		"Inflating false positive rates",
 		"The only solution: Trust me",
 		"The only solution: Regulations",
