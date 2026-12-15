@@ -22171,7 +22171,7 @@
 		"You need 100% proof it's AI",
 		"Pangram is not 100% reliable",
 		"Anecdote of someone's life ruined",
-		"Pub agents are like Nazis",
+		"Something about Nazis",
 		"Believes an AI slopper",
 		"AI is just a tool",
 		"Detectors are racist",
