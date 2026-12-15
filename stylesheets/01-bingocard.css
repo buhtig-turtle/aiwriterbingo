@@ -115,7 +115,7 @@
   background: url("../aibg.jpg") repeat-x;
   background-size: contain;
   height: 100%;
-  width: 2400px;
+  width: 4800px;
   z-index: -1;
   position: fixed;
   animation: slide 60s linear infinite;
